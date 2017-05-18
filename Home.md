@@ -10,23 +10,23 @@ If the character has advantage on the check, add 5. For disadvantage, subtract 5
 
 ### Use passive skill rules for the following ability checks: ###
 
-<i><u>Arcana</u>:</i> 
+<i><u>Arcana</u>:</i>    
 `If a player's passive Arcana score meets or exceeds an Abberation's or Dragon's CR + 10, the player knows the Monster's Maximum HP and Abilities. Also, If a player's passive Arcana score meets or exceeds a spell's level + 12, the player can know the name of the spell as that spell is being cast.`
 
-<i><u>History</u>:</i>
+<i><u>History</u>:</i>    
 `If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
 
-<i><u>Insight</u>:</i> 
+<i><u>Insight</u>:</i>    
 `If a player's passive Perception score meets or exceeeds the result of a monster's Deception check, then the player knows that the monster is trying not to reveal information.`
 
-<i><u>Nature</u>:</i> 
+<i><u>Nature</u>:</i>    
 `If a player's passive Nature score meets or exceeds a Beast's, Monstrosity's, Ooze's, or Plant's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
 
-<i><u>Perception</u>:</i> 
+<i><u>Perception</u>:</i>    
 `If a player's passive Perception score meets or exceeds the result of a monster's Stealth check, the player knows which space the monster occupies and the monster is not hidden.
 If a player's passive Perception score meets or exceeds the DC of a trap, the player knows the presence and basic mechanism of a trap.`
 
-<i><u>Religion</u>:</i> 
+<i><u>Religion</u>:</i>    
 `If a player's passive Religion score meets or exceeds a Celestial's, Elemental's, Fiend's or Undead's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
 
 ## Active Skill Rules ##
@@ -44,13 +44,14 @@ Players decide when to use active skills. As an action, a player can attempt to 
 
 `Use a Strength (Athletics) to determine the results of difficult situations you encounter while climbing, jumping or swimming. A Strength (Athletics) check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation. If your ability check meets or exceeds the DC, you succeed.`
 
-<i><u>Acrobatics</u>:</i> 
+<i><u>Acrobatics</u>:</i>    
+
 `Your Dexterity (Acrobatics) check covers your attempt to stay on your feet in a tricky situation, such as when you're trying to run across a sheet of ice, balance on a tightrope, or stay upright on a rocking ship's deck. The DM might also call for a Dexterity (Acrobatics) check to see if you can perform acrobatic stunts, including dives, rolls, somersaults, and flips.`
 
-<i><u>Medicine</u>:</i> 
-`A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`    
+<i><u>Medicine</u>:</i>    
+`A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`       
 
-`As an action, a player can attempt to use the Medicine skill. If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`
+`As an action, a player can attempt to use the Medicine skill. If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
 
 
 ***
