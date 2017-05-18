@@ -12,6 +12,7 @@ If the character has advantage on the check, add 5. For disadvantage, subtract 5
 
 <i><u>Arcana</u>:</i>    
 `If a player's passive Arcana score meets or exceeds an Abberation's or Dragon's CR + 10, the player knows the Monster's Maximum HP and Abilities.`    
+
 `If a player's passive Arcana score meets or exceeds a spell's level + 12, the player can know the name of the spell as that spell is being cast.`
 
 <i><u>History</u>:</i>    
@@ -25,6 +26,7 @@ If the character has advantage on the check, add 5. For disadvantage, subtract 5
 
 <i><u>Perception</u>:</i>    
 `If a player's passive Perception score meets or exceeds the result of a monster's Stealth check, the player knows which space the monster occupies and the monster is not hidden.`    
+
 `If a player's passive Perception score meets or exceeds the DC of a trap, the player knows the presence and basic mechanism of a trap.`
 
 <i><u>Religion</u>:</i>    
@@ -51,7 +53,7 @@ Players decide when to use active skills. As an action, a player can attempt to 
 <i><u>Medicine</u>:</i>    
 `A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`       
 
-`As an action, a player can attempt to use the Medicine skill. If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
+`If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
 
 <i><u>Survival/u>:</i>    
 `If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
@@ -59,6 +61,10 @@ Players decide when to use active skills. As an action, a player can attempt to 
 <i><u>Survival/u>:</i>    
 `If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
 
+<i><u>Sleight of Hand</u>:</i>    
+`If the result of a player's Sleight of Hand skill check exceeds a monster's passive perception, the player is able to move or set an object without the monster knowing.`       
+
+`If the result of a player's Sleight of Hand skill check exceeds the DC of a trap, the player is able to move or set an object an object within their reach without activating a trap.`
 
 ***
 # Spells #
