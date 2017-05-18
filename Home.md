@@ -38,33 +38,38 @@ Players decide when to use active skills. As an action, a player can attempt to 
 
 ### Use active skill rules for the following ability checks: ###
 
-<i><u>Athletics</u>:</i>    
-`Grapple Attack.Using at least one free hand, you try to seize the target by making a grapple check, a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). If you succeed, you subject the target to the grappled condition.`    
+<i><u>Athletics</u>:</i>
 
-`Escaping a Grapple. A grappled creature can use its action to escape. To do so, it must succeed on a Strength (Athletics) check contested by your Strength (Athletics) check.`    
-
-`Shove Attack. Using the Attack action, you can make a special melee attack to shove a creature, either to knock it prone or push it away from you. If you're able to make multiple attacks with the Attack action, this attack replaces one of them. The target of your shove must be no more than one size larger than you, and it must be within your reach. You make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). If you win the contest, you either knock the target prone or push it 5 feet away from you.`
-
-`Use a Strength (Athletics) to determine the results of difficult situations you encounter while climbing, jumping or swimming. A Strength (Athletics) check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation. If your ability check meets or exceeds the DC, you succeed.`
-
-<i><u>Acrobatics</u>:</i>    
-`Your Dexterity (Acrobatics) check covers your attempt to stay on your feet in a tricky situation, such as when you're trying to run across a sheet of ice, balance on a tightrope, or stay upright on a rocking ship's deck. The DM might also call for a Dexterity (Acrobatics) check to see if you can perform acrobatic stunts, including dives, rolls, somersaults, and flips.`
+<i><u>Acrobatics</u>:</i>
 
 <i><u>Medicine</u>:</i>    
-`A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`       
-
 `If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
 
-<i><u>Survival/u>:</i>    
-`If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
-
-<i><u>Survival/u>:</i>    
-`If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
+<i><u>Survival</u>:</i>    
+`If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.`  
 
 <i><u>Sleight of Hand</u>:</i>    
 `If the result of a player's Sleight of Hand skill check exceeds a monster's passive perception, the player is able to move or set an object without the monster knowing.`       
 
 `If the result of a player's Sleight of Hand skill check exceeds the DC of a trap, the player is able to move or set an object an object within their reach without activating a trap.`
+
+## Single-Blind Active Skill Rules ##
+
+Players decide when to use single-blind active skills. As an action, a player can attempt to use a single-blind active skill, then rolls. The player sees the result but the DM does not tell them whether or not they succeeded.
+
+### Use single-blind active skill rules for the following ability checks: ###
+
+<i><u>Animal Handling</u>:</i>    
+`If the result of a player's Animal Handling skill check exceeds a Beast monster's CR + 10, the monster does not treat the player as hostile. The effect ends if you or your companions do anything harmful to it.` 
+
+<i><u>Intimidation</u>:</i>    
+`If the result of a player's Intimidation skill check exceeds a Humanoid monster's CR + 10, the monster does not treat the player as hostile. The effect ends if you or your companions do anything harmful to it.` 
+
+<i><u>Investigation</u>:</i>    
+`If a player uses the investigation skill, they know the result of activating a mechanical trap. If the result of a player's Investigation skill check exceeds the DC of a trap, the trap cannot be activated until it is repaired.` 
+
+<i><u>Deception</u>:</i>    
+`If the result of a player's Deception skill check exceeds a monster's Passive Insight, the monster does not know whether or not the player is hiding information.` 
 
 ***
 # Spells #
