@@ -4,9 +4,7 @@
 
 Passive skills are always active. As an action, a player can attempt to use a passive skill as an ability check, then use the result instead of their passive skill check total.
 
-<i><u>Here's how to determine a character's total for a passive check</u>:</i>  10 + Ability Modifier + Proficiency Bonus
-
-If a character has advantage on the check, add 5. For disadvantage, subtract 5. The game refers to a passive check total as a <b>score</b>.
+<i><u>Here's how to determine a character's total for a passive check</u>:</i>  `10 + Ability Modifier + Proficiency Bonus + 5 (If a character has advantage on the check) -5 (If a character has disadvantage on the check` The game refers to a passive check total as a <b>score</b>.
 
 ### Use passive skill rules for the following skill checks: ###
 
