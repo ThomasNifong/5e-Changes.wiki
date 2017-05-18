@@ -38,9 +38,9 @@ Players decide when to use active skills. As an action, a player can attempt to 
 
 ### Use active skill rules for the following ability checks: ###
 
-<i><u>Athletics</u>:</i>
+<i><u>Athletics</u></i>
 
-<i><u>Acrobatics</u>:</i>
+<i><u>Acrobatics</u></i>
 
 <i><u>Medicine</u>:</i>    
 `If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
@@ -70,6 +70,25 @@ Players decide when to use single-blind active skills. As an action, a player ca
 
 <i><u>Deception</u>:</i>    
 `If the result of a player's Deception skill check exceeds a monster's Passive Insight, the monster does not know whether or not the player is hiding information.` 
+
+## Double-Blind Active Skill Rules ##
+
+Players decide when to use double-blind active skills. As an action, a player can attempt to use a double-blind active skill, then the DM rolls and does not tell the player whether or not they succeeded.
+
+### Use double-blind active skill rules for the following ability checks: ###
+
+<i><u>Perform</u>:</i>    
+`If the result of a player's Performance skill check exceeds a monster's CHA modifier + 12, the monster finds the player's performance agreeable.`    
+
+`If a player's Performance skill modifier + 10 meets or exceeds the rarity modifier of a magic item, the player may activate or attune the magic item without meeting all of the magic item's requirements. The rarity modifier of a magic item increases by +1 for each requirement to activate or attune the magic item.` 
+
+<i><u>Persuasion</u>:</i>    
+`If the result of a player's Persuasion skill check exceeds a monster's CHA modifier + 12, the monster finds the player's persuasion agreeable.`    
+
+`If a player's Persuation skill modifier + 10 meets or exceeds a monster's CHA modifier + 12 and the monster is the same type as the player, the monster does not treat the player as hostile. A player receives a -1 penalty to their Persuasion skill modifier for each level of alignment difference between the player and the monster.`    
+
+<i><u>Stealth</u>:</i>    
+`If the result of a player's Stealth skill check exceeds a monster's passive perception, the monster does not know the space the player occupies and the player is hidden.` 
 
 ***
 # Spells #
