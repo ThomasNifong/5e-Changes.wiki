@@ -11,7 +11,8 @@ If the character has advantage on the check, add 5. For disadvantage, subtract 5
 ### Use passive skill rules for the following ability checks: ###
 
 <i><u>Arcana</u>:</i>    
-`If a player's passive Arcana score meets or exceeds an Abberation's or Dragon's CR + 10, the player knows the Monster's Maximum HP and Abilities. Also, If a player's passive Arcana score meets or exceeds a spell's level + 12, the player can know the name of the spell as that spell is being cast.`
+`If a player's passive Arcana score meets or exceeds an Abberation's or Dragon's CR + 10, the player knows the Monster's Maximum HP and Abilities.`    
+`If a player's passive Arcana score meets or exceeds a spell's level + 12, the player can know the name of the spell as that spell is being cast.`
 
 <i><u>History</u>:</i>    
 `If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
@@ -23,8 +24,8 @@ If the character has advantage on the check, add 5. For disadvantage, subtract 5
 `If a player's passive Nature score meets or exceeds a Beast's, Monstrosity's, Ooze's, or Plant's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
 
 <i><u>Perception</u>:</i>    
-`If a player's passive Perception score meets or exceeds the result of a monster's Stealth check, the player knows which space the monster occupies and the monster is not hidden.
-If a player's passive Perception score meets or exceeds the DC of a trap, the player knows the presence and basic mechanism of a trap.`
+`If a player's passive Perception score meets or exceeds the result of a monster's Stealth check, the player knows which space the monster occupies and the monster is not hidden.`    
+`If a player's passive Perception score meets or exceeds the DC of a trap, the player knows the presence and basic mechanism of a trap.`
 
 <i><u>Religion</u>:</i>    
 `If a player's passive Religion score meets or exceeds a Celestial's, Elemental's, Fiend's or Undead's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
@@ -51,6 +52,12 @@ Players decide when to use active skills. As an action, a player can attempt to 
 `A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`       
 
 `As an action, a player can attempt to use the Medicine skill. If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`    
+
+<i><u>Survival/u>:</i>    
+`If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
+
+<i><u>Survival/u>:</i>    
+`If the result of a player's Survival skill check exceeds a monster's CR + 10, the player knows the size, number and direction of the monster. If the monster is huge, the player receives a +5 bonus to the result of their skill check. If the monster is tiny, the player receives a -5 penalty to the result of their skill check.` 
 
 
 ***
