@@ -9,6 +9,18 @@ Here's how to determine a character's total for a passive check: 10 + Ability Mo
 If a character has advantage on the check, add 5. For disadvantage, subtract 5. The game refers to a passive check total as a <b>score</b>.
 
 ### Use passive skill rules for the following skill checks: ###
+
+<i><u>Arcana</u>:</i> 
+`If a player's passive Arcana score meets or exceeds an Abberation's or Dragon's CR + 10, the player knows the Monster's Maximum HP, Resistances, Immunities, Vulnerabilities, Abilities and Actions. Also, If a player's passive Arcana score meets or exceeds a spell's level + 12, the player can know the name of the spell as that spell is being cast.`
+
+<i><u>History</u>:</i> If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP, Resistances, Immunities, Vulnerabilities, Abilities and Actions.
+
+<i><u>History</u>:</i> If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP, Resistances, Immunities, Vulnerabilities, Abilities and Actions.
+
+<i><u>History</u>:</i> If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP, Resistances, Immunities, Vulnerabilities, Abilities and Actions.
+
+<i><u>History</u>:</i> If a player's passive History score meets or exceeds a Fey's, Giant's or Humanoid's CR + 10, the player knows the Monster's Maximum HP, Resistances, Immunities, Vulnerabilities, Abilities and Actions.
+
 ***
 # Spells #
 
