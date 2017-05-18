@@ -45,7 +45,6 @@ Players decide when to use active skills. As an action, a player can attempt to 
 `Use a Strength (Athletics) to determine the results of difficult situations you encounter while climbing, jumping or swimming. A Strength (Athletics) check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation. If your ability check meets or exceeds the DC, you succeed.`
 
 <i><u>Acrobatics</u>:</i>    
-
 `Your Dexterity (Acrobatics) check covers your attempt to stay on your feet in a tricky situation, such as when you're trying to run across a sheet of ice, balance on a tightrope, or stay upright on a rocking ship's deck. The DM might also call for a Dexterity (Acrobatics) check to see if you can perform acrobatic stunts, including dives, rolls, somersaults, and flips.`
 
 <i><u>Medicine</u>:</i>    
