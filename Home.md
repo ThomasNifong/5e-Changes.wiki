@@ -2,7 +2,7 @@
 
 ## Passive Skill Rules ##
 
-Passive skills are always active. As an action, a player can attempt to use a passive skill then rolls. The player uses the new result instead of their passive skill check total if the new result is higher and the DM tells them whether or not the ability check succeeded.
+Passive skills are always active. As an action, a player can attempt to use a passive skill then rolls. The player uses the new result instead of their passive skill check total if the new result is higher and the DM tells them whether or not they succeeded.
 
 <i><u>Here's how to determine a character's total for a passive check</u>:</i>  `10 + Ability Modifier + Proficiency Bonus`
 
@@ -31,7 +31,7 @@ If a player's passive Perception score meets or exceeds the DC of a trap, the pl
 
 ## Active Skill Rules ##
 
-Players decide when to use active skills. As an action, a player can attempt to use an active skill, then rolls. The player sees the result and the DM tells them whether or not the ability check succeeded.
+Players decide when to use active skills. As an action, a player can attempt to use an active skill, then rolls. The player sees the result and the DM tells them whether or not they succeeded.
 
 ### Use active skill rules for the following ability checks: ###
 
@@ -42,13 +42,15 @@ Players decide when to use active skills. As an action, a player can attempt to 
 
 `Shove Attack. Using the Attack action, you can make a special melee attack to shove a creature, either to knock it prone or push it away from you. If you're able to make multiple attacks with the Attack action, this attack replaces one of them. The target of your shove must be no more than one size larger than you, and it must be within your reach. You make a Strength (Athletics) check contested by the target's Strength (Athletics) or Dexterity (Acrobatics) check (the target chooses the ability to use). If you win the contest, you either knock the target prone or push it 5 feet away from you.`
 
-`Other Strength Checks. Use a Strength (Athletics) to determine the results of difficult situations you encounter while climbing, jumping or swimming. A Strength (Athletics) check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation.`
+`Use a Strength (Athletics) to determine the results of difficult situations you encounter while climbing, jumping or swimming. A Strength (Athletics) check can model any attempt to lift, push, pull, or break something, to force your body through a space, or to otherwise apply brute force to a situation. If your ability check meets or exceeds the DC, you succeed.`
 
-<i><u>Religion</u>:</i> 
-`If a player's passive Religion score meets or exceeds a Celestial's, Elemental's, Fiend's or Undead's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
+<i><u>Acrobatics</u>:</i> 
+`Your Dexterity (Acrobatics) check covers your attempt to stay on your feet in a tricky situation, such as when you're trying to run across a sheet of ice, balance on a tightrope, or stay upright on a rocking ship's deck. The DM might also call for a Dexterity (Acrobatics) check to see if you can perform acrobatic stunts, including dives, rolls, somersaults, and flips.`
 
-<i><u>Religion</u>:</i> 
-`If a player's passive Religion score meets or exceeds a Celestial's, Elemental's, Fiend's or Undead's CR + 10, the player knows the Monster's Maximum HP and Abilities.`
+<i><u>Medicine</u>:</i> 
+`A Wisdom (Medicine) check lets you try to diagnose an illness, stabilize a dying companion or perform an autopsy.`    
+
+`As an action, a player can attempt to use the Medicine skill. If the result of a player's Medicine skill check meets or exceeds the DC of an infernal wound or poison, the player may end the effect of that wound or poison.`
 
 
 ***
